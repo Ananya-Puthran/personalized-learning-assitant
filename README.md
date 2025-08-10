@@ -1,1 +1,1 @@
-A AI based learning app that can be used offline<br>
+An AI based learning app that can be used offline<br>
