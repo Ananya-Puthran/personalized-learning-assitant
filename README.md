@@ -1,4 +1,4 @@
-
+## Personalized AI Learning Assistant
 An interactive AI-powered personal learning assistant built with Gradio and Ollama that runs offline.<br>
 
 It helps users:
