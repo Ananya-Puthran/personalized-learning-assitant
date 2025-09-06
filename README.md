@@ -19,8 +19,13 @@ In VS Code terminal
 ```bash
 pip install gradio
 ```
+
 ```bash
-Ollama run llama3
+ollama pull llama3
+```
+
+```bash
+ollama run llama3
 ```
 
 ```bash
