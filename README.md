@@ -13,4 +13,16 @@ It helps users:
 
 ## Installations
 
-Download Ollama(https://ollama.com/download)
+Download Ollama<br>(https://ollama.com/download)
+
+In VS Code terminal 
+```bash
+pip install gradio
+```
+```bash
+Ollama run llama3
+```
+
+```bash
+python app.py
+```
