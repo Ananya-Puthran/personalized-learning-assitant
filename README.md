@@ -1,11 +1,11 @@
 
-An interactive AI-powered personal learning assistant built with Gradio.
+An interactive AI-powered personal learning assistant built with Gradio.<br>
 It helps users:
 
-Assess their current knowledge level (Beginner, Intermediate, Advanced).
+1. Assess their current knowledge level (Beginner, Intermediate, Advanced).
 
-Learn AI concepts with personalized explanations.
+2. Learn AI concepts with personalized explanations.
 
-Reinforce understanding with quizzes.
+3. Reinforce understanding with quizzes.
 
-Ask deeper follow-up questions with AI-powered answers.
+4. Ask deeper follow-up questions with AI-powered answers.
