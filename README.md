@@ -46,3 +46,9 @@ ollama run llama3
 ```bash
 python app.py
 ```
+
+## Contributing
+
+Contributions are welcome!  <br>
+If you’d like to contribute, please fork the repository and submit a pull request.  
+
